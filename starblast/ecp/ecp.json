@@ -44,6 +44,8 @@
     {"name": "Seasonal - Dimed 2026", "id": "dimed_2026", "active": false, "url": "dimed_2026.png"}
   ],
   "sucp": [
+    {"name": "Contributor", "id": "contributor", "active": true, "url": "contributor.png"},
+    {"name": "Donor", "id": "donor", "active": true, "url": "donor.png"},
     {"name": "Developer", "id": "dev", "active": true, "url": "dev.png"},
     {"name": "Translator", "id": "translator", "active": true, "url": "translator.png"},
     {"name": "Shipwright", "id": "shipdesigner", "active": true, "url": "shipdesigner.jpg"},
